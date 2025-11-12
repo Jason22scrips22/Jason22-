@@ -1,0 +1,9 @@
+local args = {
+	2,
+	{
+		1,
+		1,
+		17
+	}
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Project"):WaitForChild("RemoteEvent"):WaitForChild("ControlMessageEvent"):FireServer(unpack(args))
